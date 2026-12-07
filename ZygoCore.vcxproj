@@ -163,9 +163,9 @@
     <ClCompile Include="src\zygo\crypto\aes\aes128.cpp" />
     <ClCompile Include="src\zygo\crypto\sha\sha160.cpp" />
     <ClCompile Include="src\zygo\crypto\sha\sha256.cpp" />
-    <ClCompile Include="src\zygo\debug\print_array.cpp" />
-    <ClCompile Include="src\zygo\debug\print_matrix.cpp" />
-    <ClCompile Include="src\zygo\debug\vectors_to_string.cpp" />
+    <ClCompile Include="src\zygo\dbg\print_array.cpp" />
+    <ClCompile Include="src\zygo\dbg\print_matrix.cpp" />
+    <ClCompile Include="src\zygo\dbg\vectors_to_string.cpp" />
     <ClCompile Include="src\zygo\geometry\intersection\intersections.cpp" />
     <ClCompile Include="src\zygo\geometry\segment\segment2.cpp" />
     <ClCompile Include="src\zygo\geometry\segment\segment3.cpp" />
@@ -259,10 +259,10 @@
     <ClInclude Include="src\zygo\crypto\aes\aes128.h" />
     <ClInclude Include="src\zygo\crypto\sha\sha160.h" />
     <ClInclude Include="src\zygo\crypto\sha\sha256.h" />
-    <ClInclude Include="src\zygo\debug\print_array.h" />
-    <ClInclude Include="src\zygo\debug\print_matrix.h" />
-    <ClInclude Include="src\zygo\debug\useful_macros.h" />
-    <ClInclude Include="src\zygo\debug\vectors_to_string.h" />
+    <ClInclude Include="src\zygo\dbg\print_array.h" />
+    <ClInclude Include="src\zygo\dbg\print_matrix.h" />
+    <ClInclude Include="src\zygo\dbg\useful_macros.h" />
+    <ClInclude Include="src\zygo\dbg\vectors_to_string.h" />
     <ClInclude Include="src\zygo\geometry\intersection\intersections.h" />
     <ClInclude Include="src\zygo\geometry\primitive\triangle_with_normal.h" />
     <ClInclude Include="src\zygo\geometry\segment\segment2.h" />

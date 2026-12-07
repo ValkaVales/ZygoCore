@@ -16,9 +16,6 @@
     <Filter Include="zygo\core\io">
       <UniqueIdentifier>{6e859b56-3846-4000-b598-ad690a8419bd}</UniqueIdentifier>
     </Filter>
-    <Filter Include="zygo\debug">
-      <UniqueIdentifier>{5e3ea7dc-bf81-4ba3-8529-0925b0a7bc0d}</UniqueIdentifier>
-    </Filter>
     <Filter Include="zygo\math">
       <UniqueIdentifier>{523e6ba4-4a3c-4c6f-896c-7e780efe70c8}</UniqueIdentifier>
     </Filter>
@@ -109,6 +106,9 @@
     <Filter Include="zygo\physics\articulated">
       <UniqueIdentifier>{a3c3a4c0-f0f2-4e09-92fe-d3041f782747}</UniqueIdentifier>
     </Filter>
+    <Filter Include="zygo\dbg">
+      <UniqueIdentifier>{5e3ea7dc-bf81-4ba3-8529-0925b0a7bc0d}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="src\zygo\app\sim_clock.cpp">
@@ -168,17 +168,11 @@
     <ClCompile Include="src\zygo\math\common\array_funcs.cpp">
       <Filter>zygo\math\common</Filter>
     </ClCompile>
-    <ClCompile Include="src\zygo\debug\vectors_to_string.cpp">
-      <Filter>zygo\debug</Filter>
-    </ClCompile>
     <ClCompile Include="src\zygo\math\vector\cross_vectors_funcs.cpp">
       <Filter>zygo\math\vector</Filter>
     </ClCompile>
     <ClCompile Include="src\zygo\random\weighted_choice.cpp">
       <Filter>zygo\random</Filter>
-    </ClCompile>
-    <ClCompile Include="src\zygo\debug\print_array.cpp">
-      <Filter>zygo\debug</Filter>
     </ClCompile>
     <ClCompile Include="src\zygo\math\common\color.cpp">
       <Filter>zygo\math\common</Filter>
@@ -269,9 +263,6 @@
     </ClCompile>
     <ClCompile Include="src\zygo\math\bigint\big_int3.cpp">
       <Filter>zygo\math\bigint</Filter>
-    </ClCompile>
-    <ClCompile Include="src\zygo\debug\print_matrix.cpp">
-      <Filter>zygo\debug</Filter>
     </ClCompile>
     <ClCompile Include="src\zygo\io_helpers\matrix_serialize.cpp">
       <Filter>zygo\io_helpers</Filter>
@@ -372,6 +363,15 @@
     <ClCompile Include="src\zygo\ai\rl\parallel_ppo.cpp">
       <Filter>zygo\ai\rl</Filter>
     </ClCompile>
+    <ClCompile Include="src\zygo\dbg\print_array.cpp">
+      <Filter>zygo\dbg</Filter>
+    </ClCompile>
+    <ClCompile Include="src\zygo\dbg\print_matrix.cpp">
+      <Filter>zygo\dbg</Filter>
+    </ClCompile>
+    <ClCompile Include="src\zygo\dbg\vectors_to_string.cpp">
+      <Filter>zygo\dbg</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="src\zygo\app\sim_clock.h">
@@ -410,14 +410,8 @@
     <ClInclude Include="src\zygo\core\types.h">
       <Filter>zygo\core</Filter>
     </ClInclude>
-    <ClInclude Include="src\zygo\debug\print_array.h">
-      <Filter>zygo\debug</Filter>
-    </ClInclude>
     <ClInclude Include="src\zygo\math\common\array_funcs.h">
       <Filter>zygo\math\common</Filter>
-    </ClInclude>
-    <ClInclude Include="src\zygo\debug\useful_macros.h">
-      <Filter>zygo\debug</Filter>
     </ClInclude>
     <ClInclude Include="src\zygo\math\common\consts.h">
       <Filter>zygo\math\common</Filter>
@@ -467,9 +461,6 @@
     <ClInclude Include="src\zygo\io_helpers\vectors_serialize.h">
       <Filter>zygo\io_helpers</Filter>
     </ClInclude>
-    <ClInclude Include="src\zygo\debug\vectors_to_string.h">
-      <Filter>zygo\debug</Filter>
-    </ClInclude>
     <ClInclude Include="src\zygo\math\vector\cross_vectors_funcs.h">
       <Filter>zygo\math\vector</Filter>
     </ClInclude>
@@ -517,9 +508,6 @@
     </ClInclude>
     <ClInclude Include="src\zygo\io_helpers\matrix_serialize.h">
       <Filter>zygo\io_helpers</Filter>
-    </ClInclude>
-    <ClInclude Include="src\zygo\debug\print_matrix.h">
-      <Filter>zygo\debug</Filter>
     </ClInclude>
     <ClInclude Include="src\zygo\containers\circular_buffer\circular_buffer.h">
       <Filter>zygo\containers\circular_buffer</Filter>
@@ -625,6 +613,18 @@
     </ClInclude>
     <ClInclude Include="src\zygo\ai\rl\parallel_ppo.h">
       <Filter>zygo\ai\rl</Filter>
+    </ClInclude>
+    <ClInclude Include="src\zygo\dbg\print_array.h">
+      <Filter>zygo\dbg</Filter>
+    </ClInclude>
+    <ClInclude Include="src\zygo\dbg\print_matrix.h">
+      <Filter>zygo\dbg</Filter>
+    </ClInclude>
+    <ClInclude Include="src\zygo\dbg\useful_macros.h">
+      <Filter>zygo\dbg</Filter>
+    </ClInclude>
+    <ClInclude Include="src\zygo\dbg\vectors_to_string.h">
+      <Filter>zygo\dbg</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>
