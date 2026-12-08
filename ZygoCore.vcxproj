@@ -113,7 +113,8 @@
       <GenerateDebugInformation>true</GenerateDebugInformation>
     </Link>
     <PostBuildEvent>
-      <Command>copy_after_build.bat</Command>
+      <Command>if exist "$(ProjectDir)copy_after_build.bat" call "$(ProjectDir)copy_after_build.bat"</Command>
+      <Message>Optional local step: copy_after_build.bat runs only if it exists (it is not in the repository)</Message>
     </PostBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
@@ -135,7 +136,8 @@
       <GenerateDebugInformation>true</GenerateDebugInformation>
     </Link>
     <PostBuildEvent>
-      <Command>copy_after_build.bat</Command>
+      <Command>if exist "$(ProjectDir)copy_after_build.bat" call "$(ProjectDir)copy_after_build.bat"</Command>
+      <Message>Optional local step: copy_after_build.bat runs only if it exists (it is not in the repository)</Message>
     </PostBuildEvent>
   </ItemDefinitionGroup>
   <ItemGroup>
