@@ -79,8 +79,8 @@ void HingeJoint::draw( IPhysicsDrawer const& drawer, double axis_length ) const
   Vector3 p1 = worldAnchorA();
   Vector3 p2 = worldAnchorB();
 
-  drawer.line( p1, p1 + worldAxisA() * axis_length, makeColorLighter( objA->getColor() ) );
-  drawer.line( p2, p2 + worldAxisB() * axis_length, makeColorLighter( objB->getColor() ) );
+  //drawer.line( p1, p1 + worldAxisA() * axis_length, makeColorLighter( objA->getColor() ) );
+  //drawer.line( p2, p2 + worldAxisB() * axis_length, makeColorLighter( objB->getColor() ) );
 }
 
 // ------------------------------------------------------------------------- reaction loads
