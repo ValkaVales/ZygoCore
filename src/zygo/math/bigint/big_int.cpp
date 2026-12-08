@@ -3,7 +3,7 @@
 #include <zygo/core/assert.h>
 #include <zygo/core/str.h>
 #include <zygo/math/common/scalar.h>
-#include <iostream>
+#include <cstdio>
 
 
 namespace zygo {
@@ -323,18 +323,18 @@ void BigInt::printRaw( char const * name )
 {
   printf( "printRaw()  len %d   %s\n", len, name ? name : "-" );
   for ( int i = 0; i < len; ++i )
-    printf( "%lld\n", val[i] );
+    printf( "%lld\n", (long long)val[i] );
   printf( "\n" );
 }
 
 void BigInt::print( int radix, char const * name )
 {
   if ( name )
-    std::cout << name << ": ";
+    printf( "%s: ", name );
 
   if ( len == 1 && radix == 10 )
   {
-    std::cout << val[0] << std::endl;
+    printf( "%lld\n", (long long)val[0] );
     return;
   }
 
@@ -358,10 +358,7 @@ void BigInt::print( int radix, char const * name )
   }
 
   char const * s = buf + k + 1;
-  std::string st( s );
-  //for ( int i = len - 1; i >= 0; i-- )
-  //  std::cout << val[i];
-  std::cout << st << std::endl;
+  printf( "%s\n", s );
 }
 
 void BigInt::shiftLeft()
